@@ -1,0 +1,71 @@
+.topsession{
+
+    position: absolute;
+    width: 100%;
+    height: 60%;
+    background-color: orange;
+    border-radius: 0px 0px 0px 50px;
+    z-index: 10;
+
+    animation: fromtoptobottom 5s linear; 
+}
+
+.AddToCartBtn{
+    position: absolute;
+    width: 60%;
+    height: 10%;
+    left: 40%;
+    top:90%;
+    --border-radius: 50px 0px 0px 0px;
+    
+}
+.mainbackground{
+    //background-color:black;
+    --ion-background-color:rgb(32, 32, 32);
+    --margin:0px;
+}
+
+.midsession{
+    position: absolute;
+    height: 35.5%;
+    width: 100%;
+    background-color: white;
+    top: 55%;
+    z-index: 9;
+    border-radius: 0px 0px 0px 50px;
+    animation: fromtoptobottomMidsession 5s linear; 
+    padding: 50PX 0px 0px 0px;
+}
+
+.productimage{
+ animation: SpinAnimation 10s linear infinite; 
+}
+
+@keyframes SpinAnimation{
+
+    from{
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+     } 
+}
+
+@keyframes fromtoptobottom{
+    from{
+      top: -500px;
+    }
+    to{
+      top: 0px;
+    }
+}
+
+
+@keyframes fromtoptobottomMidsession{
+    from{
+      top: -500px;
+    }
+    to{
+      top: 55%;
+    }
+}

@@ -1,0 +1,80 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>currencycheckerpage</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+
+
+
+   <ion-item>
+    <ion-input label="FROM Currency" labelPlacement="stacked" placeholder="0.00" [(ngModel)]="amount" inputmode="number"></ion-input>
+  </ion-item>
+
+  <div style="margin: 16px;">
+
+      <ion-label>From Currency</ion-label>
+    <ion-select label="Currency" placeholder="Select Currency" (ionChange)="SelectFromCurrency($event)">
+      <ion-select-option value="USD">USD</ion-select-option>
+      <ion-select-option value="CNY">CNY</ion-select-option>
+      <ion-select-option value="MYR">MYR</ion-select-option>
+      <ion-select-option value="SGD">SGD</ion-select-option>
+    </ion-select>
+
+    <hr>
+  <ion-label>To Currency </ion-label>
+    <ion-select label="Currency" placeholder="Select Currency" (ionChange)="SelectToCurrency($event)">
+      <ion-select-option value="USD">USD</ion-select-option>
+      <ion-select-option value="CNY">CNY</ion-select-option>
+      <ion-select-option value="MYR">MYR</ion-select-option>
+      <ion-select-option value="SGD">SGD</ion-select-option>
+    </ion-select>
+
+  </div>
+
+
+  <ion-button style="width: 90%; margin: 20px;" (click)="convertCurrency()">Convert</ion-button>
+
+  <ion-button style="width: 90%; margin: 20px;" (click)="ShowHistories()">Histories</ion-button>
+
+
+
+  <div style="margin: 16px;">
+
+
+    <h1>From : {{FROMCountry}} | To : {{TOCountry}} </h1>
+
+    <h2>{{MyConvertRateData.query.amount}} {{MyConvertRateData.query.from}} = 
+      {{MyConvertRateData.result}} {{MyConvertRateData.query.to}}</h2>
+
+    <!-- <h2>"success": {{MyConvertRateData.success}}</h2> -->
+<!-- 
+    <h2> "query": 
+        "from": {{MyConvertRateData.query.from}},
+        "to": {{MyConvertRateData.query.to}},
+        "amount": {{MyConvertRateData.query.amount}}
+    ,</h2>
+
+
+    <h2>
+      "info": 
+      "timestamp": {{MyConvertRateData.info.timestamp}},
+      "rate": 3.{{MyConvertRateData.info.rate}}
+    </h2>
+
+  
+    <h2>
+    "date": {{MyConvertRateData.date}}
+    "result": {{MyConvertRateData.result}}</h2> -->
+    
+
+
+
+  </div>
+
+
+
+
+</ion-content>

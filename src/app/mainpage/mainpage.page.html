@@ -1,0 +1,56 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>mainpage</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+<!-- 
+  <ion-button (click)="LinkToSecondPage()">Click Me</ion-button>
+  <ion-list>
+    <ion-item *ngFor="let pair of productlist">
+      <h1>{{pair.ProductName}}</h1> 
+      <ion-button (click)="LinktoProductDetail(pair.Id)" >GET ID</ion-button>
+    </ion-item>
+  </ion-list> -->
+
+
+  <!-- <div class="scroll-x">
+    <div *ngFor="let pair of HorizontalListitem">
+  
+          <ion-card  >
+          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/card-media.png" />
+          <ion-card-header>
+            <ion-card-title>Card Title</ion-card-title>
+            <ion-card-subtitle>Card Subtitle</ion-card-subtitle>
+          </ion-card-header>
+
+          <ion-card-content>
+            Here's a small text description for the card content. Nothing more, nothing less.
+          </ion-card-content>
+        </ion-card>
+    </div>
+  </div> -->
+
+<swiper-container 
+[slidesPerView]="1.45"
+[spaceBetween]="10"
+[watchSlidesProgress]="true"
+[centeredSlides]="true"
+class="carousel-swiper">
+
+  <swiper-slide class="swiper-slide" *ngFor="let pair of productlist" >
+    <div class="carousel-card"  [ngStyle]="{'background-color':pair.BackgroundColor}">
+      <img class="DisplayProductImage" src="/assets/FoodImage.png">
+
+
+      <ion-label>
+        {{pair.ProductName}}
+      </ion-label>
+    </div>
+  </swiper-slide>
+
+</swiper-container>
+
+
+</ion-content>

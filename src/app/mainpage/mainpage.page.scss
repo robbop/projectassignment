@@ -1,0 +1,66 @@
+.scroll-x {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    gap: 10px;
+    padding: 10px;
+    -ms-overflow-style:none; // internet explorer edge;
+    scrollbar-width: none;
+}
+
+.card{
+    // min-width: 120px;
+    // height: 75px;
+    background-color: rgb(194, 194, 194);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.ProductSliderContainer{
+
+  position: relative;
+  overflow: hidden;
+  width: 70%;
+  height: 400px;
+  background-color: orangered;
+  border-radius: 15px;
+}
+
+.DisplayProductImage{
+
+  position: absolute;
+  width: 300px;
+  height: 200px;
+  top: 0%;
+  left: 18%;
+  z-index: 10;
+}
+
+.carousel-swiper .swiper-slide{
+  transform: scale(0.85); //1 1.2
+  transition: transform 0.3s ease;
+}
+
+.carousel-swiper .swiper-slide-active{
+  transform: scale(1);
+}
+
+.carousel-card{
+
+  position: relative;
+  overflow: hidden;
+  height: 400px;
+  background-color: red;
+  border-radius: 15px;
+  //box-shadow: 0px 4px 10px black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+}
+
+

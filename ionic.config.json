@@ -1,0 +1,7 @@
+{
+  "name": "projectassignent",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

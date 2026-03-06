@@ -1,0 +1,32 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>checkweatherwarningpage</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+
+  <ion-list>
+    <ion-item *ngFor="let pair of MyWarningList">
+
+          <ion-card>
+        <ion-card-header>
+          <!-- <ion-card-title>{{pair.heading_bm}}</ion-card-title> -->
+          <ion-card-title>{{pair.heading_en}}</ion-card-title>
+
+          <ion-card-subtitle>{{pair.valid_from}} to {{pair.valid_to}}</ion-card-subtitle>
+          
+        </ion-card-header>
+
+        <ion-card-content>
+          {{pair.text_bm}}
+          {{pair.text_en}}
+        </ion-card-content>
+      </ion-card>
+
+
+    </ion-item>
+  </ion-list>
+
+</ion-content>

@@ -1,0 +1,71 @@
+<ion-content [fullscreen]="true" class="mainbackground">
+
+
+  <div class="topsession" >
+
+    <h1>My Order</h1> 
+
+    <div class="scrollable-list">
+<ion-list class="CartItemList">
+      <ion-item *ngFor="let pair of cartlist">
+        <ion-grid>
+          <ion-row class="CartItemRow">
+
+            <ion-col size="6" class="CartItemLeft">
+
+              <div class="BackgroundColorForCartItem" [ngStyle]="{'background-color':pair.BackgroundColor }"></div>
+              <img src={{pair.productImage}} class="ProductImage" />
+
+              <ion-card class="quantitySession">
+
+                <ion-grid >
+                  <ion-row>
+                     <ion-col (click)="minusQty(pair.Id)" class="quantitytext" size="3" >-</ion-col>
+                    <ion-col size="auto"><div class="divider"></div> </ion-col>
+                    <ion-col class="quantitytext" size="3">  {{pair.Quantity}} </ion-col>
+                    <ion-col size="auto"><div class="divider"></div> </ion-col>
+                    <ion-col (click)="plusQty(pair.Id)" class="quantitytext" size="3">+</ion-col>
+                    </ion-row>
+                </ion-grid>
+          
+
+              </ion-card>
+
+            </ion-col>
+
+            <ion-col size="6" class="CartItemRight">
+
+              <h1>{{pair.ProductName}}</h1>
+
+              <h1>{{pair.ProductPrice}}</h1>
+              
+            </ion-col>
+
+
+          </ion-row>
+
+        </ion-grid>
+
+      </ion-item>
+    </ion-list>
+    </div>
+    
+    
+
+
+  </div>
+
+
+  <div class="GrandTotalSession">
+
+    <h5 style="color: white;" class="myGrandTotalText"> Total <span>${{GrandTotal}}</span> </h5>
+
+  </div>
+
+  <ion-button class="AddToCartBtn">
+    CheckOut
+  </ion-button>
+
+  
+
+</ion-content>

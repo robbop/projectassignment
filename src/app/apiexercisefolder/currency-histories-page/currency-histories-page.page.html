@@ -1,0 +1,67 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>CurrencyHistoriesPage</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+ 
+
+  <ion-list>
+    <ion-item *ngFor="let pair of CurrencyHistories">
+
+
+      <ion-card>
+        <ion-card-header>
+          <ion-card-subtitle>{{pair.Date}}</ion-card-subtitle>
+          <ion-card-title> {{pair.FromAmount}} {{pair.FromCountry}} =  {{pair.ToAmount}} {{pair.ToCountry}} </ion-card-title>
+        </ion-card-header>
+
+        <ion-card-content>
+
+        </ion-card-content>
+        
+        <!-- <ion-card-content>
+          <div>
+              <h2>"success": {{pair.success}}</h2>
+
+              <h2> "query": 
+                  "from": {{pair.query.from}},
+                  "to": {{pair.query.to}},
+                  "amount": {{pair.query.amount}}
+              ,</h2>
+
+
+              <h2>
+                "info": 
+                "timestamp": {{pair.info.timestamp}},
+                "rate": 3.{{pair.info.rate}}
+              </h2>
+
+            
+              <h2>
+              "date": {{pair.date}}
+              "result": {{pair.result}}</h2>
+    
+          </div>
+        </ion-card-content> -->
+      </ion-card>
+
+
+      <!-- <div>
+        <h2>{{pair.FromCountry}}</h2>
+        <h2>{{pair.ToCountry}}</h2>
+
+
+        <h2>{{pair.FromAmount}}</h2>
+        <h2>{{pair.ToAmount}}</h2>
+
+        <h2>{{pair.Date}}</h2>
+      </div> -->
+
+    </ion-item>
+
+  </ion-list>
+
+  
+</ion-content>

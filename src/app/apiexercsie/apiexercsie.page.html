@@ -1,0 +1,25 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>apiexercsie</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  
+
+  <ion-list>
+
+    <ion-item *ngFor="let pair of data">
+
+      <ion-label>{{pair.location.location_name}}</ion-label>
+
+      <ion-label>Morning: {{pair.morning_forecast}}</ion-label>
+      <ion-label>Afternoon: {{pair.afternoon_forecast}}</ion-label>
+      <ion-label>Night: {{pair.night_forecast}}</ion-label>
+
+      <ion-label>Summary: {{pair.summary_forecast}}</ion-label>
+    </ion-item>
+  </ion-list>
+
+
+</ion-content>
